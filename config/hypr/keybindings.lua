@@ -139,6 +139,18 @@ for i = 1, 4 do
     end)
 end
 
+-- Absolute workspace switching (for split keyboard layer macros)
+-- Super+Ctrl+1..8: switch to absolute workspace (DP=1-4, HDMI=5-8)
+-- Super+Ctrl+Shift+1..8: move active window to absolute workspace
+for i = 1, 8 do
+    hl.bind(main_mod .. " + CONTROL + " .. i, function()
+        hl.dispatch(hl.dsp.focus({ workspace = tostring(i) }))
+    end)
+    hl.bind(main_mod .. " + CONTROL + SHIFT + " .. i, function()
+        hl.dispatch(hl.dsp.window.move({ workspace = tostring(i) }))
+    end)
+end
+
 
 -- ================================ --
 --          SYSTEM / UI             --
