@@ -42,17 +42,6 @@ hl.window_rule({
     scrolling_width = 0.6,
 })
 
--- Wine/Proton installers via ofix (Spacewar 480) — float + center
-hl.window_rule({
-    name  = "wine-installer-float",
-    match = {
-        class = "(?i)(^steam_app_480$|^wine$|^proton$|setup|install)",
-        fullscreen = false,
-    },
-    float  = true,
-    center = true,
-})
-
 hl.window_rule({
     match      = { class = "(?i)(^steam_app_.*|.*game.*|^com\\.mojang\\.minecraft$)" },
     no_anim    = true,
