@@ -31,6 +31,7 @@ hl.bind(main_mod .. " + u", hl.dsp.exec_cmd(programs.utilities))
 -- ================================ --
 hl.bind(main_mod .. " + c", hl.dsp.window.close())
 hl.bind(main_mod .. " + q", hl.dsp.window.close())
+hl.bind(main_mod .. " + SHIFT + q", hl.dsp.global("caelestia:forceQuit"))
 hl.bind(main_mod .. " + space", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(main_mod .. " + ALT + space", function()
     local w = hl.get_active_window()
