@@ -1,0 +1,6 @@
+[
+    {
+        "from": "kitty.conf",
+        "to": "~/.local/state/caelestia/theme/kitty.conf"
+    }
+]

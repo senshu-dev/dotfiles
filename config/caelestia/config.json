@@ -1,0 +1,5 @@
+{
+    "theme": {
+        "postHook": "pkill -USR1 -x kitty"
+    }
+}

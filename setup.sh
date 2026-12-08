@@ -56,6 +56,12 @@ setup_kitty() {
 setup_caelestia() {
     info "Copying Caelestia shell config..."
     copy_config "$CONFIG_SRC/caelestia/shell.json" "$HOME/.config/caelestia/shell.json"
+    if [[ -f "$CONFIG_SRC/caelestia/config.json" ]]; then
+        copy_config "$CONFIG_SRC/caelestia/config.json" "$HOME/.config/caelestia/config.json"
+    fi
+    if [[ -d "$CONFIG_SRC/caelestia/themes" ]]; then
+        copy_config "$CONFIG_SRC/caelestia/themes" "$HOME/.config/caelestia/themes"
+    fi
     for mon_dir in "$CONFIG_SRC"/caelestia/monitors/*/; do
         local mon_name
         mon_name="$(basename "$mon_dir")"
